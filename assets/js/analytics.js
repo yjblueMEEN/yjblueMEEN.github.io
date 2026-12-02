@@ -2,7 +2,7 @@
   "use strict";
 
   // Copy the public Website ID (not an API key) from Umami Cloud Settings.
-  const SITE_ID = "";
+  const SITE_ID = "0a8804c5-8cb4-4bc9-9ced-2ff2036b5705";
   const HOST = "bluehorror.com";
   const CLOUD_SCRIPT = "https://cloud.umami.is/script.js";
   const CLOUD_LOGIN = "https://cloud.umami.is/login";
