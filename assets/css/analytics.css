@@ -1,0 +1,66 @@
+[data-privacy-control] {
+  align-self: center;
+  min-block-size: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  cursor: pointer;
+}
+
+@media (max-width: 1050px) {
+  [data-privacy-control] { align-self: start; }
+}
+
+.portfolio-privacy-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  box-sizing: border-box;
+  inline-size: min(34rem, calc(100% - 2rem));
+  max-block-size: calc(100% - 2rem);
+  overflow: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid #cfd6e0;
+  border-radius: 1rem;
+  background: #fff;
+  color: #162133;
+  box-shadow: 0 1rem 4rem rgb(0 0 0 / 20%);
+  font: inherit;
+  overflow-wrap: break-word;
+}
+
+.portfolio-privacy-dialog::backdrop { background: rgb(15 23 42 / 58%); }
+.portfolio-privacy-dialog h2 { margin: 0 0 1rem; font-size: 1.35rem; line-height: 1.25; }
+.portfolio-privacy-dialog p { margin: .75rem 0; line-height: 1.55; }
+.portfolio-privacy-dialog [role="status"] { font-weight: 650; }
+.portfolio-privacy-dialog label { display: flex; gap: .6rem; align-items: baseline; font-weight: 650; }
+.portfolio-privacy-dialog input { accent-color: #1555b7; }
+
+.portfolio-privacy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem;
+  margin-top: 1.2rem;
+}
+
+.portfolio-privacy-actions button {
+  min-block-size: 2.75rem;
+  padding: .45rem .8rem;
+  border: 1px solid #cfd6e0;
+  border-radius: .4rem;
+  background: #fff;
+  color: #162133;
+  font: inherit;
+  cursor: pointer;
+}
+
+.portfolio-privacy-actions button:disabled { color: #526275; cursor: default; }
+.portfolio-privacy-actions a { color: #11469a; text-decoration: underline; }
+[data-privacy-control]:focus-visible,
+.portfolio-privacy-dialog :focus-visible { outline: 2px solid #1555b7; outline-offset: 3px; }
